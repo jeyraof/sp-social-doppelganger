@@ -1,0 +1,10 @@
+# direnv
+.direnv/
+.envrc
+
+# env files
+.env
+.env.*
+
+# tracked template
+!.env.example
