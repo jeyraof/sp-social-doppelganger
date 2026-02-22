@@ -15,3 +15,6 @@ dist/
 
 # runtime state
 data/
+
+# parallel worktrees
+.worktrees/
