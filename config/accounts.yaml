@@ -1,0 +1,44 @@
+mappings:
+  - source:
+      platform: x
+      handle: elonmusk
+      enabled: true
+      providers:
+        - public_proxy
+        - official_api
+    target:
+      spAccountId: sp_elon
+      credentialRef: SP_ELON
+
+  - source:
+      platform: x
+      handle: ljm
+      enabled: true
+      providers:
+        - public_proxy
+        - official_api
+    target:
+      spAccountId: sp_ljm
+      credentialRef: SP_LJM
+
+  - source:
+      platform: truthsocial
+      handle: realdonaldtrump
+      enabled: true
+      providers:
+        - public_proxy
+        - official_api
+    target:
+      spAccountId: sp_trump
+      credentialRef: SP_TRUMP
+
+  - source:
+      platform: bluesky
+      handle: potus.bsky.social
+      enabled: false
+      providers:
+        - public_proxy
+        - official_api
+    target:
+      spAccountId: sp_potus
+      credentialRef: SP_POTUS

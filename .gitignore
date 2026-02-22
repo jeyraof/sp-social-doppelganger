@@ -8,3 +8,10 @@
 
 # tracked template
 !.env.example
+
+# dependencies and build output
+node_modules/
+dist/
+
+# runtime state
+data/
